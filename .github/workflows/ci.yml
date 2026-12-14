@@ -23,7 +23,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Preparar ambiente
-        uses: ./setup-ambiente
+        uses: jcardozo-strix/ci-central/setup-ambiente@main
         with:
           node-version: ${{ inputs.node_version }}
 
